@@ -1,0 +1,7 @@
+Este vídeo es un extracto del video:
+
+🔗 {original_video_url}
+
+En este fragmento hablamos sobre:
+
+{summary}

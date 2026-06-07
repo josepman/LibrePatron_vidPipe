@@ -1,0 +1,57 @@
+{
+  "video_path": "/path/to/video.mp4",
+  "chapters_path": "/path/to/chapters.txt",
+  "srt_path": "/path/to/subtitles.srt",
+  "output_dir": "/path/to/output"
+
+
+  "intro_video": "/path/to/intro.mp4",
+  "outro_video": "/path/to/outro.mp4",
+
+  "header_template": "templates/header.txt",
+  "footer_template": "templates/footer.txt",
+
+  "original_video_url": "URL_LINK",
+
+  "title": {
+    "prefix": " Cabecera titulo: ",
+    "suffix": " | Ejemplo de prefijo"
+  },
+
+  "language": "es",
+  "privacy_status": "private",
+  "category_id": "22",
+
+  "default_tags": [
+    "Salud",
+    "Deporte",
+    "Aventura",
+  ],
+
+  "clip_export": {
+    "precise_cut": true,
+    "video_codec": "libx264",
+    "preset": "veryfast",
+    "crf": 18,
+    "audio_codec": "aac",
+    "audio_bitrate": "192k",
+    "end_padding_seconds": 2.5,
+    "fade_out": {
+      "enabled": true,
+      "duration_seconds": 1.5
+    }
+  },
+
+  "description": {
+    "mode": "simple",
+    "max_transcript_chars": 650,
+    "num_sentences": 2,
+    "fallback_to_title_if_summary_empty": true
+  },
+
+  "schedule": {
+    "enabled": false,
+    "start_datetime": "2026-06-10T18:00:00+02:00",
+    "every_days": 2
+  }
+}
